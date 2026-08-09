@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#40501f">
+<meta name="description" content="Wedding Nikah invitation of Thasleema S & Adnan Nazir">
+<title>Thasleema S & Adnan Nazir | Nikah Invitation</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@400;500;600&display=swap');
+
+  :root{
+    --olive:#40501f;
+    --olive2:#65743a;
+    --gold:#a77b2d;
+    --cream:#f8f0e4;
+    --paper:#fffaf3;
+    --ink:#27251e;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    color:var(--ink);
+    background:
+      radial-gradient(circle at 10% 15%, rgba(167,123,45,.08), transparent 25%),
+      radial-gradient(circle at 90% 80%, rgba(64,80,31,.08), transparent 25%),
+      var(--cream);
+    font-family:'Montserrat',sans-serif;
+  }
+  .hero{
+    min-height:100vh;
+    display:grid;
+    place-items:center;
+    padding:28px 16px;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::before,.hero::after{
+    content:"";
+    position:absolute;
+    width:280px;height:280px;
+    border:1px solid rgba(167,123,45,.28);
+    border-radius:50%;
+    pointer-events:none;
+  }
+  .hero::before{top:-150px;left:-150px}
+  .hero::after{bottom:-150px;right:-150px}
+  .invitation{
+    width:min(520px,100%);
+    background:var(--paper);
+    box-shadow:0 20px 60px rgba(55,42,25,.18);
+    border:1px solid rgba(167,123,45,.3);
+    position:relative;
+    border-radius:2px;
+    overflow:hidden;
+  }
+  .invitation img{
+    display:block;
+    width:100%;
+    height:auto;
+  }
+  .scroll-hint{
+    position:absolute;
+    bottom:18px;
+    left:50%;
+    transform:translateX(-50%);
+    color:white;
+    font-size:11px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    background:rgba(45,45,30,.5);
+    padding:8px 12px;
+    border-radius:30px;
+    backdrop-filter:blur(5px);
+  }
+
+  section{padding:76px 18px}
+  .wrap{max-width:980px;margin:auto}
+  .eyebrow{
+    text-align:center;
+    text-transform:uppercase;
+    letter-spacing:4px;
+    font-size:11px;
+    color:var(--gold);
+    font-weight:600;
+  }
+  h1,h2,h3{font-family:'Cormorant Garamond',serif}
+  .section-title{
+    text-align:center;
+    color:var(--olive);
+    font-size:clamp(34px,6vw,52px);
+    margin:8px 0 12px;
+    font-weight:600;
+  }
+  .script{
+    font-family:'Great Vibes',cursive;
+    color:var(--olive);
+    font-size:clamp(45px,8vw,72px);
+    line-height:1;
+  }
+  .intro{text-align:center;font-family:'Cormorant Garamond',serif;font-size:22px;line-height:1.6}
+  .ornament{text-align:center;color:var(--gold);font-size:25px;margin:18px 0}
+
+  .countdown{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+    max-width:700px;
+    margin:34px auto 0;
+  }
+  .timebox{
+    background:rgba(255,250,243,.8);
+    border:1px solid rgba(167,123,45,.25);
+    padding:18px 8px;
+    text-align:center;
+    box-shadow:0 8px 24px rgba(55,42,25,.06);
+  }
+  .timebox strong{
+    display:block;
+    color:var(--olive);
+    font:600 34px 'Cormorant Garamond',serif;
+  }
+  .timebox span{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:#6d665c}
+
+  .details{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+    margin-top:35px;
+  }
+  .card{
+    background:rgba(255,250,243,.86);
+    border:1px solid rgba(167,123,45,.22);
+    padding:30px 20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(55,42,25,.06);
+  }
+  .icon{font-size:28px;margin-bottom:12px}
+  .card h3{font-size:28px;color:var(--olive);margin:5px 0}
+  .card p{font-size:13px;line-height:1.8;margin:8px 0}
+  .map-btn,.calendar-btn{
+    display:inline-block;
+    margin-top:12px;
+    padding:11px 16px;
+    border:1px solid var(--olive);
+    color:var(--olive);
+    text-decoration:none;
+    font-size:10px;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+    transition:.25s;
+  }
+  .map-btn:hover,.calendar-btn:hover{background:var(--olive);color:white}
+
+  .family{
+    background:rgba(64,80,31,.06);
+    text-align:center;
+  }
+  .family p{
+    max-width:760px;
+    margin:14px auto;
+    font-family:'Cormorant Garamond',serif;
+    font-size:21px;
+    line-height:1.65;
+  }
+  .quote{
+    max-width:760px;
+    margin:0 auto;
+    text-align:center;
+    font-family:'Cormorant Garamond',serif;
+    font-size:25px;
+    line-height:1.55;
+  }
+  .arabic{font-size:25px;margin-bottom:12px}
+  footer{
+    text-align:center;
+    padding:45px 18px 60px;
+    background:#343d20;
+    color:#f7efdf;
+  }
+  footer .script{color:#f7efdf;font-size:52px}
+  footer p{font-size:11px;letter-spacing:2px;text-transform:uppercase;opacity:.85}
+  .top{
+    position:fixed;right:16px;bottom:16px;
+    width:42px;height:42px;border-radius:50%;
+    border:0;background:var(--olive);color:white;cursor:pointer;
+    box-shadow:0 6px 20px rgba(0,0,0,.2);
+    z-index:5;
+  }
+  @media(max-width:680px){
+    .details{grid-template-columns:1fr}
+    .countdown{gap:6px}
+    .timebox{padding:14px 4px}
+    .timebox strong{font-size:27px}
+    section{padding:60px 16px}
+  }
+</style>
+</head>
+<body>
+
+<main>
+  <section class="hero" id="home">
+    <div class="invitation">
+      <img src="invitation.jpg" alt="Wedding invitation of Thasleema S and Adnan Nazir">
+    </div>
+    <div class="scroll-hint">Scroll for details ↓</div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">In the name of Allah, the Most Gracious, the Most Merciful</div>
+      <h2 class="section-title">Two hearts, one beautiful beginning</h2>
+      <div class="ornament">✦ ─── ♥ ─── ✦</div>
+      <p class="intro">
+        With the grace and blessings of Almighty Allah,<br>
+        we invite you to celebrate the <b>Nikah</b> of
+      </p>
+      <p style="text-align:center;margin:34px 0 8px">
+        <span class="script">Thasleema S</span>
+      </p>
+      <p style="text-align:center;font-family:'Cormorant Garamond',serif;font-size:28px;margin:0 0 8px">&amp;</p>
+      <p style="text-align:center;margin:0">
+        <span class="script">Adnan Nazir</span>
+      </p>
+      <div class="ornament">❦</div>
+
+      <div class="countdown" aria-label="Countdown to the Nikah">
+        <div class="timebox"><strong id="days">--</strong><span>Days</span></div>
+        <div class="timebox"><strong id="hours">--</strong><span>Hours</span></div>
+        <div class="timebox"><strong id="minutes">--</strong><span>Minutes</span></div>
+        <div class="timebox"><strong id="seconds">--</strong><span>Seconds</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="family">
+    <div class="wrap">
+      <div class="eyebrow">With love &amp; blessings</div>
+      <h2 class="section-title">Our Families</h2>
+      <p>
+        <b>Thasleema S</b><br>
+        Grand D/o Late Ali Kunju &amp; Late Saudha Beevi,<br>
+        Late C P Manju &amp; Late M Ishathu Laila
+      </p>
+      <div class="ornament">❦</div>
+      <p>
+        <b>Adnan Nazir</b><br>
+        S/o Mr. Naziru Kunju &amp; Mrs. Simi Naziru Kunju,<br>
+        Puthen Tharayil House, Kappil East,<br>
+        Krishnapuram P.O.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">Save the date</div>
+      <h2 class="section-title">The Nikah</h2>
+      <div class="details">
+        <div class="card">
+          <div class="icon">♡</div>
+          <h3>17 September 2026</h3>
+          <p>Thursday<br>Rabi ul Akhir 6, 1448</p>
+        </div>
+        <div class="card">
+          <div class="icon">◷</div>
+          <h3>11:30 AM</h3>
+          <p>Nikah Ceremony</p>
+          <a class="calendar-btn" href="data:text/calendar;charset=utf-8,BEGIN:VCALENDAR%0AVERSION:2.0%0ABEGIN:VEVENT%0ADTSTART:20260917T060000Z%0ADTEND:20260917T073000Z%0ASUMMARY:Thasleema%20S%20%26%20Adnan%20Nazir%20-%20Nikah%0ALOCATION:Grand%20Highness%20Convention%20Center%2C%20Ayiramthengu%2C%20Oachira%0AEND:VEVENT%0AEND:VCALENDAR" download="Thasleema-Adnan-Nikah.ics">Add to calendar</a>
+        </div>
+        <div class="card">
+          <div class="icon">⌖</div>
+          <h3>Grand Highness</h3>
+          <p>Convention Center<br>Ayiramthengu, Oachira</p>
+          <a class="map-btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Grand+Highness+Convention+Center+Ayiramthengu+Oachira">Open in Maps</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="quote">
+        <div class="arabic">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</div>
+        <i>“And among His signs is that He created for you from among yourselves mates that you may find tranquility in them; and He placed between you affection and mercy.”</i>
+        <div style="margin-top:12px;font-size:16px">— Qur'an 30:21</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="script">Sharing Happiness</div>
+  <p>Lamiyа S • Friends and Family</p>
+  <div style="font-size:22px;margin-top:14px">♥</div>
+</footer>
+
+<button class="top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+
+<script>
+  // Nikah date/time in India (IST, UTC+05:30)
+  const target = new Date("2026-09-17T11:30:00+05:30").getTime();
+
+  function updateCountdown(){
+    const now = Date.now();
+    let diff = Math.max(0, target - now);
+    const d = Math.floor(diff / 86400000); diff %= 86400000;
+    const h = Math.floor(diff / 3600000); diff %= 3600000;
+    const m = Math.floor(diff / 60000); diff %= 60000;
+    const s = Math.floor(diff / 1000);
+    document.getElementById("days").textContent = d;
+    document.getElementById("hours").textContent = String(h).padStart(2,"0");
+    document.getElementById("minutes").textContent = String(m).padStart(2,"0");
+    document.getElementById("seconds").textContent = String(s).padStart(2,"0");
+  }
+  updateCountdown();
+  setInterval(updateCountdown,1000);
+</script>
+</body>
+</html>
